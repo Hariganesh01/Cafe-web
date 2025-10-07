@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+    
+
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-bottom:30px;
+   background-color:rgb(224, 72, 26); 
+    
+    
+}
+#cafe{
+    margin-left: 10px;
+}
+.head h3{
+   color: rgb(10, 0,0);
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    color: rgb(10, 0,0);
+
+}
+nav a:hover{
+    color: aliceblue;
+}
+.content {
+    text-align: center;
+    padding: 50px;
+    
+    background-image: url(f8e21d4ff463cf4e8ef9ee56de70e5f2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.content h2{
+    color:rgb(224, 72, 26) ;
+}
+.content p{
+    padding: 40px;
+    color: aliceblue;
+
+}
+button{
+    padding: 20px;
+    background-color:rgb(224, 72, 26);
+    color: rgb(13, 3, 1) ;
+    border: none;
+
+
+}
+button:hover{
+    transform: scale(1.2);
+    box-shadow: 10px 5px 10px rgb(15, 14, 14);
+    
+}
+.features {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 25px;
+      padding: 40px;
+    }
+.card {
+      border: 1px solid orangered;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+    }
+.card h3{
+        color: rgb(224, 72, 26);
+    }
+ .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 0px 35px rgb(224, 72, 26);
+    }
+    footer{
+        background-color: black;
+        color:rgb(224, 72, 26) ;
+        padding: 40px;
+        text-align: center;
+    }
+    @media (max-width:768px) {
+        .features {
+            grid-template-columns:1fr;
+        }
+        nav a{
+            flex-direction: column;
+        }
+    }
